@@ -1,0 +1,147 @@
+/* Variables para coherencia visual */
+:root {
+    --primario: #1a2a6c;
+    --secundario: #b21f1f;
+    --gris-fondo: #d1d8e0;
+    --blanco: #ffffff;
+    --texto: #2c3e50;
+}
+
+/* Configuración de página */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--gris-fondo);
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Contenedor tipo Tarjeta Ancha */
+.contenedor-principal {
+    max-width: 1150px;
+    width: 100%;
+    background-color: var(--blanco);
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* Header estilizado */
+header {
+    background: linear-gradient(135deg, var(--primario), #2a48cc);
+    color: white;
+    padding: 3.5rem 2rem;
+    text-align: center;
+}
+
+/* Navegación con lista horizontal */
+nav {
+    background-color: #222;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 1.2rem;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00d4ff;
+}
+
+/* Contenido Principal */
+main {
+    padding: 50px 80px;
+}
+
+h2 {
+    color: var(--primario);
+    border-bottom: 3px solid var(--secundario);
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+/* Artículos y Aside */
+.tarjeta-info {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--primario);
+}
+
+.dato-curioso {
+    background-color: #fff4e5;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 30px 0;
+    border: 1px dashed #e67e22;
+}
+
+/* Formulario Estilizado */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--primario);
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+/* Botón Vistoso y Funcional */
+.btn-enviar {
+    background: linear-gradient(135deg, var(--primario), var(--secundario));
+    color: white;
+    padding: 18px;
+    border: none;
+    border-radius: 50px;
+    width: 100%;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn-enviar:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    filter: brightness(1.1);
+}
+
+/* Footer */
+footer {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 30px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    main { padding: 25px; }
+    nav ul { flex-direction: column; align-items: center; }
+}
